@@ -2,9 +2,10 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 import { LugaresRoutingModule } from './lugares-routing-module';
+import { LugarComponent } from './lugar-component/lugar-component';
 
 @NgModule({
-  declarations: [],
+  declarations: [LugarComponent],
   imports: [CommonModule, LugaresRoutingModule],
 })
 export class LugaresModule {}
