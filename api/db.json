@@ -1,0 +1,30 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Restaurantes",
+      "descricao": "Lugares para alimentação"
+    },
+    {
+      "nome": "Shoppings",
+      "descricao": "Lugares para passear Atualizado",
+      "id": "9YGp2EUnDak"
+    },
+    {
+      "nome": "Restaurantes",
+      "descricao": "Melhores comidas da região",
+      "id": "NvYyuhEdU0s"
+    },
+    {
+      "nome": "Hoteis",
+      "descricao": "As melhores hospitalidades",
+      "id": "6um8EvC8ykA"
+    },
+    {
+      "nome": "teste",
+      "descricao": "teste",
+      "id": "rnkEaJnxJVk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

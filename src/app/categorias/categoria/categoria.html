@@ -4,7 +4,7 @@
     <form id="categoriaForm" [formGroup]="camposForm" (ngSubmit)="salvar()">
         <div class="mb-4 mt-2">
             <label class="block text-gray-600 font-medium mb-2">Nome</label>
-            <input formControlName="nome" type="text" id="nome" name="nome" placeholder="Ex: restaurantes, Paraias, Shopping" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400" required />
+            <input formControlName="nome" type="text" id="nome" name="nome" placeholder="Ex: Restaurantes, Praias, Shoppings" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400" required />
             <span *ngIf="isCampoInvalido('nome')" class="text-red-500 text-sm" >Campo obrigatório</span>
         </div>
 

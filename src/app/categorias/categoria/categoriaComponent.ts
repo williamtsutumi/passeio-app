@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
+import { CategoriaService } from '../categoria-service';
 
 @Component({
   selector: 'app-categoria',
@@ -11,7 +12,7 @@ export class CategoriaComponent {
 
   camposForm: FormGroup;
 
-  constructor() {
+  constructor(private service: CategoriaService) {
     this.camposForm = new FormGroup({
       nome: new FormControl('', Validators.required),
       descricao: new FormControl('', Validators.required)
@@ -21,9 +22,18 @@ export class CategoriaComponent {
   salvar() {
     this.camposForm.markAllAsTouched();
 
-    if (this.camposForm.valid) {
-      console.log(this.camposForm.value);
+    if (!this.camposForm.valid) {
+      return;
     }
+
+    this.service
+      .salvar(this.camposForm.value)
+      .subscribe({
+        next: cat => {
+          this.camposForm.reset();
+        },
+        error: erro => console.log(erro)
+      });
 
   }
 
