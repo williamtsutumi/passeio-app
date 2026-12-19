@@ -1,7 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { Layout } from './layout/layout';
-import { CategoriasModule } from '../categorias/categorias-module';
 
 const routes: Routes = [
   {
@@ -11,17 +10,29 @@ const routes: Routes = [
       {
         path: 'categorias',
         loadChildren: () => import('../categorias/categorias-module').then(m => m.CategoriasModule),
-        pathMatch: 'full'
+        pathMatch: 'full',
+        data: {
+          titulo: 'Categorias',
+          subtitulo: 'Cadastre uma nova categoria'
+        }
       },
       {
         path: 'lugares',
         loadChildren: () => import('../lugares/lugares-module').then(m => m.LugaresModule),
-        pathMatch: 'full'
+        pathMatch: 'full',
+        data: {
+          titulo: 'Lugares',
+          subtitulo: 'Cadastre um novo lugar'
+        }
       },
       {
         path: 'galeria',
         loadChildren: () => import('../galeria/galeria-module').then(m => m.GaleriaModule),
-        pathMatch: 'full'
+        pathMatch: 'full',
+        data: {
+          titulo: 'Lista de Lugares legais',
+          subtitulo: 'Descubra os melhores lugares para explorar'
+        }
       }
     ]
   }
@@ -30,8 +41,7 @@ const routes: Routes = [
 @NgModule({
   imports: [RouterModule.forChild(routes)],
   exports: [
-    RouterModule,
-    CategoriasModule
+    RouterModule
   ],
 })
 export class TemplateRoutingModule {}
