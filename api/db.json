@@ -34,7 +34,7 @@
   "lugares": [
     {
       "nome": "Praia do Zé",
-      "categoria": "1",
+      "categoria": "Praias",
       "localizacao": "Rio de Janeiro, RJ",
       "urlFoto": "https://conhecimentocientifico.r7.com/wp-content/uploads/2020/09/praias-o-que-sao-caracteristicas-e-importancia-para-o-meio-ambiente-5.jpg",
       "avaliacao": "4",
@@ -42,7 +42,7 @@
     },
     {
       "nome": "Restaurante Costa Rica",
-      "categoria": "NvYyuhEdU0s",
+      "categoria": "Restaurantes",
       "localizacao": "Pato Branco, PR",
       "urlFoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWy97ywHs7BL8Og-DrzvG-sar9kRwY7DzCeFY_fRTjnQ&s=10",
       "avaliacao": "5",
@@ -50,7 +50,7 @@
     },
     {
       "nome": "Parque do Ingá",
-      "categoria": "pKglvyW8UV8",
+      "categoria": "Parques",
       "localizacao": "Maringá, PR",
       "urlFoto": "https://storage.maringa.pr.gov.br/1/3c6fc64d-69fa-4956-a796-82f3b034778e.jpg",
       "avaliacao": "4",
@@ -58,7 +58,7 @@
     },
     {
       "nome": "Praia do Girassol",
-      "categoria": "2anA8iwFzsQ",
+      "categoria": "Praias",
       "localizacao": "Salvador, BA",
       "urlFoto": "https://img.magnific.com/fotos-premium/cena-de-praia-tranquila-com-ondas-suaves-lavando-sobre-areia-dourada-sob-um-ceu-azul-claro_259266-5010.jpg?semt=ais_hybrid&w=740&q=80",
       "avaliacao": "4",
@@ -66,7 +66,7 @@
     },
     {
       "nome": "Restaurante do Zé",
-      "categoria": "NvYyuhEdU0s",
+      "categoria": "Restaurantes",
       "localizacao": "Chuí, RS",
       "urlFoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlyFCdCXxxh_ZHbtscX6Y_PfAjHpurH89UplQ2tm6vLQ&s=10",
       "avaliacao": "5",

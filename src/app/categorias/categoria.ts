@@ -1,5 +1,5 @@
 export class Categoria {
     id?: number;
-    nome?: string;
+    nome: string = '';
     descricao?: string;
 }

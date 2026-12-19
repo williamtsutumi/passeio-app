@@ -17,8 +17,8 @@ export class GaleriaComponent implements OnInit {
   http = inject(HttpClient);
 
   lugares = signal<Lugar[]>([]);
-  categoriasFiltro: Categoria[] = [];
-  categoriaFiltro: string = '';
+  categoriasFiltro = signal<Categoria[]>([]);
+  categoriaFiltro: string = '-1';
   nomeFiltro: string = '';
 
   constructor(
@@ -31,7 +31,7 @@ export class GaleriaComponent implements OnInit {
   ngOnInit(): void {
       this.categoriaService.obterTodas()
         .subscribe({
-          next: cat => this.categoriasFiltro = cat
+          next: cat => this.categoriasFiltro.set(cat)
         });
 
       this.lugarService.obterTodos()
