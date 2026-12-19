@@ -24,6 +24,37 @@
       "nome": "teste",
       "descricao": "teste",
       "id": "rnkEaJnxJVk"
+    },
+    {
+      "nome": "Parques",
+      "descricao": "Viver bem",
+      "id": "pKglvyW8UV8"
+    }
+  ],
+  "lugares": [
+    {
+      "nome": "Praia do Zé",
+      "categoria": "1",
+      "localizacao": "RJ",
+      "urlFoto": "Foto",
+      "avaliacao": "4",
+      "id": "PBwHyiQTysA"
+    },
+    {
+      "nome": "Restaurante costa rica",
+      "categoria": "NvYyuhEdU0s",
+      "localizacao": "PR",
+      "urlFoto": "teste ff",
+      "avaliacao": "5",
+      "id": "qHzKCzPZwnI"
+    },
+    {
+      "nome": "Parque do Ingá",
+      "categoria": "pKglvyW8UV8",
+      "localizacao": "Maringá, PR",
+      "urlFoto": "https://storage.maringa.pr.gov.br/1/3c6fc64d-69fa-4956-a796-82f3b034778e.jpg",
+      "avaliacao": "4",
+      "id": "-htyq4UDohA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

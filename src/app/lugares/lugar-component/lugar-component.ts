@@ -2,6 +2,7 @@ import { Component, OnInit, signal } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
 import { Categoria } from '../../categorias/categoria';
 import { CategoriaService } from '../../categorias/categoria-service';
+import { LugarService } from '../lugar-service';
 
 @Component({
   selector: 'app-lugar-component',
@@ -14,7 +15,11 @@ export class LugarComponent implements OnInit {
   camposForm: FormGroup;
   categorias = signal<Categoria[]>([]);
 
-  constructor(private categoriaService: CategoriaService) {
+  constructor(
+    private categoriaService: CategoriaService,
+    private service: LugarService
+  ) {
+
     this.camposForm = new FormGroup({
       nome: new FormControl('', Validators.required),
       categoria: new FormControl('', Validators.required),
@@ -25,7 +30,16 @@ export class LugarComponent implements OnInit {
   }
 
   salvar() {
+    if (!this.camposForm.valid) {
+      return;
+    }
 
+    this.service
+      .salvar(this.camposForm.value)
+      .subscribe({
+        next: l => this.camposForm.reset(),
+        error: erro => console.log(erro)
+      });
   }
 
   isCampoInvalido(nomeCampo: string) : boolean {
