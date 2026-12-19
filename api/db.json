@@ -21,17 +21,12 @@
       "id": "6um8EvC8ykA"
     },
     {
-      "nome": "teste",
-      "descricao": "teste",
-      "id": "rnkEaJnxJVk"
-    },
-    {
       "nome": "Parques",
       "descricao": "Viver bem",
       "id": "pKglvyW8UV8"
     },
     {
-      "nome": "Praia",
+      "nome": "Praias",
       "descricao": "Lugares para as férias de ano novo",
       "id": "2anA8iwFzsQ"
     }
@@ -40,16 +35,16 @@
     {
       "nome": "Praia do Zé",
       "categoria": "1",
-      "localizacao": "RJ",
-      "urlFoto": "Foto",
+      "localizacao": "Rio de Janeiro, RJ",
+      "urlFoto": "https://conhecimentocientifico.r7.com/wp-content/uploads/2020/09/praias-o-que-sao-caracteristicas-e-importancia-para-o-meio-ambiente-5.jpg",
       "avaliacao": "4",
       "id": "PBwHyiQTysA"
     },
     {
-      "nome": "Restaurante costa rica",
+      "nome": "Restaurante Costa Rica",
       "categoria": "NvYyuhEdU0s",
-      "localizacao": "PR",
-      "urlFoto": "teste ff",
+      "localizacao": "Pato Branco, PR",
+      "urlFoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWy97ywHs7BL8Og-DrzvG-sar9kRwY7DzCeFY_fRTjnQ&s=10",
       "avaliacao": "5",
       "id": "qHzKCzPZwnI"
     },
@@ -64,16 +59,16 @@
     {
       "nome": "Praia do Girassol",
       "categoria": "2anA8iwFzsQ",
-      "localizacao": "BA",
-      "urlFoto": "https://www.google.com/imgres?q=praia&imgurl=https%3A%2F%2Fconhecimentocientifico.r7.com%2Fwp-content%2Fuploads%2F2020%2F09%2Fpraias-o-que-sao-caracteristicas-e-importancia-para-o-meio-ambiente-5.jpg&imgrefurl=https%3A%2F%2Fconhecimentocientifico.r7.com%2Fpraias-o-que-sao%2F&docid=3HlX6awCYN9GTM&tbnid=1L14VuWZNzx_TM&vet=12ahUKEwi_5dqko96YAxW9HbkGHcEjA04QnPAOegQIbxAA..i&w=820&h=547&hcb=2&ved=2ahUKEwi_5dqko96YAxW9HbkGHcEjA04QnPAOegQIbxAA",
+      "localizacao": "Salvador, BA",
+      "urlFoto": "https://img.magnific.com/fotos-premium/cena-de-praia-tranquila-com-ondas-suaves-lavando-sobre-areia-dourada-sob-um-ceu-azul-claro_259266-5010.jpg?semt=ais_hybrid&w=740&q=80",
       "avaliacao": "4",
       "id": "8qxhVMdh3FQ"
     },
     {
       "nome": "Restaurante do Zé",
       "categoria": "NvYyuhEdU0s",
-      "localizacao": "RS",
-      "urlFoto": "https://www.google.com/imgres?q=restaurante%20do%20z%C3%A9&imgurl=http%3A%2F%2Fdaquilapa.tudoeste.com.br%2Fwp-content%2Ffiles%2Fsites%2F3%2F2017%2F08%2Fambiente-ga-4.jpg&imgrefurl=https%3A%2F%2Fdaquilapa.tudoeste.com.br%2F2017%2F08%2F08%2Fsaborosas-novidades%2F&docid=ZuRgN6eqb8PPuM&tbnid=orJvAmWXZGzNSM&vet=12ahUKEwjxsfLao96YAxV5r5UCHbWBCJMQnPAOegQIcBAA..i&w=800&h=600&hcb=2&ved=2ahUKEwjxsfLao96YAxV5r5UCHbWBCJMQnPAOegQIcBAA",
+      "localizacao": "Chuí, RS",
+      "urlFoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlyFCdCXxxh_ZHbtscX6Y_PfAjHpurH89UplQ2tm6vLQ&s=10",
       "avaliacao": "5",
       "id": "G7SURrDhwb4"
     }
