@@ -1,1 +1,47 @@
-<p>lugar-component works!</p>
+<div class="p-6 max-w-lg mx-auto bg-white shadow-lg rounded-lg mt-6">
+    <h2 class="text-2x1 font-semibold text-gray-700 mb-1">Novo Lugar</h2>
+    <hr/>
+    <form id="lugarForm" [formGroup]="camposForm" (ngSubmit)="salvar()">
+        <div class="mb-4 mt-2">
+            <label for="nome" class="block text-gray-600 font-medium mb-2">Nome do Lugar</label>
+            <input formControlName="nome" type="text" id="nome" name="nome" placeholder="Ex: Praia do Sol, Restaurante Estrela" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400" required />
+            <span *ngIf="isCampoInvalido('nome')" class="text-red-500 text-sm" >Campo obrigatório</span>
+        </div>
+
+        <div class="mb-4">
+            <label class="block text-gray-600 font-medium mb-2">Categoria</label>
+            <select id="categoria" name="categoria" formControlName="categoria" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:outline-none focus:ring focus:ring-blue-400">
+                <option [value]="">Selecione uma categoria</option>
+                <option *ngFor="let categoria of categorias()" [value]="categoria.id">{{ categoria.nome }}</option>
+            </select>
+        </div>
+
+        <div class="mb-4">
+            <label for="localizacao" class="block text-gray-600 font-medium mb-2">Localizacao</label>
+            <input formControlName="localizacao" type="text" id="localizacao" name="localizacao" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400" required />
+            <span *ngIf="isCampoInvalido('localizacao')" class="text-red-500 text-sm" >Campo obrigatório</span>
+        </div>
+
+        <div class="mb-4">
+            <label for="fotoUrl" class="block text-gray-600 font-medium mb-2">Url da Foto</label>
+            <input formControlName="fotoUrl" type="text" id="fotoUrl" name="fotoUrl" placeholder="Ex: http://exemplo.com/foto.png" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400" required />
+            <span *ngIf="isCampoInvalido('fotoUrl')" class="text-red-500 text-sm" >Campo obrigatório</span>
+        </div>
+        
+        <div class="mb-4">
+            <label class="block text-gray-600 font-medium mb-2">Avaliação</label>
+            <select id="avaliacao" name="avaliacao" formControlName="avaliacao" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:outline-none focus:ring focus:ring-blue-400">
+                <option [value]="">Selecione uma avaliacao</option>
+                <option [value]="1">1 - Ruim</option>
+                <option [value]="2">2 - Regular</option>
+                <option [value]="3">3 - Bom</option>
+                <option [value]="4">4 - Muito Bom</option>
+                <option [value]="5">5 - Excelente</option>
+            </select>
+        </div>
+
+        <button type="submit" class="w-full bg-blue-600 text-white font-semibold p-3 rounded shadow hover:bg-blue-700">
+            Cadatrar Categoria
+        </button>
+    </form>
+</div>
